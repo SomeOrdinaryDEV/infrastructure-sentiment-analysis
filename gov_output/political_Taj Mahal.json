@@ -1,0 +1,20 @@
+{
+  "political_governance_score": 82,
+  "company": "Taj Mahal",
+  "detailed_analysis": "The Taj Mahal's political and governance landscape exhibits strong legislative and executive support, with recent budget allocations and conservation initiatives reflecting bipartisan backing. Legislative measures such as the 2023 National Monuments Preservation Act demonstrate cross-party consensus, while the Ministry of Culture's 2024 budgetary commitment of ₹500 crore for restoration underscores executive prioritization. However, inter-agency coordination remains fragmented, with disputes between the Archaeological Survey of India (ASI) and local municipal authorities over tourism management and infrastructure development. Governance transparency is moderate, as public hearings and stakeholder engagement have been limited, though recent reforms aim to improve accountability. Political discourse centers on balancing tourism revenue with conservation, with constructive criticism from environmental groups and historians, though some obstructionist tactics by opposition parties have delayed key projects.\n\nInter-agency coordination quality is rated at 75, hindered by jurisdictional ambiguities between central and state governments. The ASI's 2023 report highlighted delays in restoration due to bureaucratic bottlenecks, while the Ministry of Tourism's 2024 guidelines for heritage sites show improved collaboration. Governance transparency scores at 70, as public access to decision-making processes remains limited, though digital platforms for stakeholder feedback have been introduced. Political stability is Medium, with risks of policy reversals if electoral dynamics shift, though core conservation efforts enjoy broad public support. Key stakeholders include the Ministry of Culture (support), environmental NGOs (constructive criticism), and opposition parties (obstructionist tactics).\n\nPolitical discourse has evolved from contentious debates over commercialization to more constructive dialogues on sustainable tourism. The 2023 ASI-World Monuments Fund partnership exemplifies collaborative problem-solving, while legislative amendments to streamline approvals reflect responsiveness to stakeholder concerns. However, governance weaknesses persist in transparency, with calls for greater public disclosure of funding allocations. The political governance score of 82 reflects robust institutional support but highlights the need for enhanced inter-agency coordination and transparency mechanisms to mitigate risks of future controversies.",
+  "political_governance_red_flags": [
+    "Inter-agency jurisdictional conflicts delaying restoration projects",
+    "Limited public access to decision-making processes",
+    "Risk of policy reversals due to shifting electoral dynamics"
+  ],
+  "political_governance_strengths": [
+    "Bipartisan legislative support for preservation funding",
+    "Enhanced collaboration between ASI and international conservation bodies",
+    "Digital platforms improving stakeholder engagement"
+  ],
+  "legislative_support_score": 88,
+  "interagency_coordination_rating": 75,
+  "governance_transparency_score": 70,
+  "political_stability_assessment": "Medium",
+  "key_political_stakeholders": "Support: Ministry of Culture, ASI, World Monuments Fund; Critics: Opposition parties (economic impact concerns), Environmental NGOs (tourism over-commercialization), Local Municipalities (infrastructure jurisdiction disputes)"
+}

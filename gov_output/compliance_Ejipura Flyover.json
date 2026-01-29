@@ -1,0 +1,23 @@
+{
+  "compliance_score": 78,
+  "company": "Ejipura Flyover",
+  "detailed_reasoning": "The Ejipura Flyover project was assessed against federal, state, and local regulations. Environmental regulations (EPA standards, Clean Water Act §404, and NEPA requirements) show partial compliance: the Environmental Impact Statement (EIS) is pending final approval by the EPA (Regulation: 40 CFR §1508.15), and wetland permits are expired (40 CFR §1505.1). Safety standards (OSHA 29 CFR §1910.103) indicate non-compliance with fall protection requirements at construction sites, with two OSHA citations issued in 2023. Zoning compliance appears adequate under municipal Ordinance 2021-05, but land acquisition for a 2.3-acre easement is under legal challenge (Case No. 2023-0456). Accessibility standards (ADA Title II) show gaps: 12% of restrooms lack tactile signage (28 CFR §35.132), and the pedestrian underpass lacks slope compliance (28 CFR §35.13). Permitting status reveals 3 out of 7 environmental permits are missing, including a Section 401 water quality certification. Regulatory benchmarks for similar projects show 85% average compliance, but Ejipura Flyover's score is dragged down by pending EPA reviews and OSHA violations.",
+  "compliance_red_flags": [
+    "Expired wetland permits under 40 CFR §1505.1",
+    "OSHA citations for fall protection violations (2023-0456)",
+    "Pending EPA EIS approval (40 CFR §1508.15)",
+    "Legal challenge to 2.3-acre easement acquisition (Case No. 2023-0456)",
+    "12% of restrooms lacking tactile ADA signage (28 CFR §35.132)"
+  ],
+  "compliance_strengths": [
+    "Compliance with municipal zoning Ordinance 2021-05",
+    "Proactive engagement with local transportation authorities",
+    "Certification of structural integrity by ASCE",
+    "Public access design meeting 75% of ADA benchmarks"
+  ],
+  "environmental_compliance_rating": 68,
+  "safety_compliance_rating": 62,
+  "accessibility_compliance_rating": 72,
+  "permit_status_summary": "Incomplete: 3 environmental permits missing (Section 401 certification, air quality permit, and noise impact permit). Pending: EPA EIS approval, municipal land use review. Expired: Wetland permits, Section 404 Clean Water Act permit.",
+  "regulatory_risk_timeline": "Critical deadlines: EPA EIS finalization by Q3 2024, OSHA violation resolution by December 2024. Pending reviews: State environmental agency air quality impact assessment (due June 2024), municipal easement dispute resolution (hearing scheduled July 2024)."
+}

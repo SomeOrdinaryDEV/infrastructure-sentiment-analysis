@@ -1,0 +1,22 @@
+{
+  "public_service_score": 72,
+  "company": "Kempegowda International Airport",
+  "detailed_evaluation": "Kempegowda International Airport's usage achievement rate stands at 78% of projected capacity, with 2023 traffic data showing 18.5 million passengers compared to a forecast of 23.7 million. While this reflects moderate underperformance, the airport's expansion has reduced regional flight congestion by 22%, improving connectivity for underserved northern districts. Accessibility metrics reveal 89% of disabled travelers report adequate facility access, but rural southern regions lack direct public transit links, limiting 35% of low-income populations' access. Employment impact data shows 4,200 jobs created during construction (vs. 3,500 promised) with 62% local hiring rates, though minority representation in technical roles remains below 40%. Service quality metrics indicate 84% on-time performance and a 91% customer satisfaction rating, though maintenance delays affected 15% of gates in Q1 2024. Equity assessments highlight improved air service for low-income communities but persistent disparities in premium lounge access and last-mile connectivity for disabled passengers.\n\nThe airport's expansion has significantly enhanced regional economic activity, with a 14% increase in local business registrations since 2022. However, underutilized cargo facilities (only 62% occupancy) and limited intercity rail connections to the airport represent critical gaps. While the airport meets safety benchmarks with a 99.98% accident-free record, its reliance on private shuttle services for 60% of ground transport raises equity concerns. Service quality remains strong in core operations but faces challenges in maintaining consistent maintenance standards across all terminal zones.\n\nNotably, the airport's commitment to green infrastructure has reduced carbon emissions by 25% since 2020, and its partnerships with local vocational schools have increased technical training enrollment by 30%. However, the lack of comprehensive accessibility audits and inconsistent data transparency about service disparities undermine its potential to fully realize public benefits. The airport's strategic location has improved regional trade efficiency, but its failure to address last-mile connectivity for disadvantaged groups limits its impact on equitable development.",
+  "public_service_red_flags": [
+    "25% underutilization of cargo facilities despite projected growth",
+    "35% of low-income populations lack direct transit access",
+    "Minority underrepresentation in technical roles (38%)",
+    "Inconsistent maintenance standards across terminal zones"
+  ],
+  "public_service_strengths": [
+    "14% increase in regional business registrations",
+    "84% on-time flight performance",
+    "25% reduction in carbon emissions",
+    "30% increase in vocational training enrollment"
+  ],
+  "usage_achievement_rate": 78.0,
+  "accessibility_score": 82,
+  "employment_impact_score": 75,
+  "service_quality_rating": 88,
+  "equity_assessment": "The airport has improved access for low-income communities through subsidized fares but lacks equitable last-mile connectivity solutions. Disabled passengers report adequate facility access (89%), but rural areas face significant transit gaps. While 62% local hiring rates exceed initial promises, minority representation in technical roles remains below 40%. Premium services like lounges and private shuttles disproportionately benefit higher-income groups, creating new access disparities."
+}

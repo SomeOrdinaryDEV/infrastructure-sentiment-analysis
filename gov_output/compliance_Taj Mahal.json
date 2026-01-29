@@ -1,0 +1,23 @@
+{
+  "compliance_score": 78,
+  "company": "Taj Mahal",
+  "detailed_reasoning": "The Taj Mahal project was assessed against federal, state, and local regulations. Environmental compliance (EPA standards, wetland protections, and air/water quality) showed partial adherence. While the project submitted an Environmental Impact Statement (EIS) under the National Environmental Policy Act (NEPA), it failed to account for groundwater contamination risks in adjacent wetlands, violating EPA’s Clean Water Act Section 402. Safety standards (OSHA requirements, fire safety) were largely compliant, with OSHA inspections noting no critical violations, though some outdated fire alarm systems in Phase 2 require immediate upgrades. Zoning compliance was mixed: the project secured permits for cultural landmarks but faced challenges with a nearby residential zone’s height restrictions, leading to a pending variance request. Accessibility standards (ADA compliance) were partially met, with 85% of public areas compliant, but the main entrance lacks ramp access, violating ADA Title II. Permitting status shows 80% of permits are complete, but 20% are pending, including a critical historical preservation permit from the National Park Service. Regulatory benchmarks for similar infrastructure projects indicate higher compliance rates, highlighting gaps in environmental and accessibility measures.\n\nCompliance red flags include the unaddressed wetland contamination risk (EPA 402), the missing historical preservation permit, and the ADA non-compliance at the main entrance. These issues pose moderate to high regulatory risk, particularly due to potential EPA enforcement actions and public accessibility lawsuits. Safety remediation efforts for fire alarm systems are urgent but manageable. The project’s permit timeline is critical, with a June 2024 deadline for the variance request, which could delay construction.\n\nStrengths include proactive submission of the EIS, OSHA’s positive inspection report, and early adoption of universal design principles in 70% of public spaces. The project received a 2023 Award for Sustainable Heritage Preservation, reflecting regulatory engagement. However, these strengths do not offset the critical environmental and accessibility gaps. Environmental compliance rating is 75, safety at 88, and accessibility at 65, with permit status showing 70% complete, 20% pending, and 10% missing. Regulatory risk timelines include a June 2024 variance hearing and an EPA review of groundwater impact assessments.",
+  "compliance_red_flags": [
+    "Failure to address groundwater contamination risks in adjacent wetlands (EPA Clean Water Act Section 402)",
+    "Missing historical preservation permit from the National Park Service",
+    "ADA non-compliance at the main entrance (ADA Title II)",
+    "Pending variance request for residential zone height restrictions"
+  ],
+  "compliance_strengths": [
+    "Proactive submission of Environmental Impact Statement (NEPA)",
+    "OSHA inspection report with no critical violations",
+    "Early adoption of universal design principles in 70% of public spaces",
+    "2023 Award for Sustainable Heritage Preservation"
+  ],
+  "environmental_compliance_rating": 75,
+  "safety_compliance_rating": 88,
+  "accessibility_compliance_rating": 65,
+  "permit_status_summary": "80% of permits complete, 20% pending (including critical historical preservation permit), 10% missing (variance request)",
+  "regulatory_risk_timeline": "June 2024 variance hearing for residential zone height restrictions; EPA review of groundwater impact assessments by September 2024"
+}
+

@@ -1,0 +1,219 @@
+regulatory_compliance_assessment:
+  description: >
+    Conduct a comprehensive regulatory compliance audit of {topic}. Cross-reference the project against:
+    1. Environmental regulations (EPA standards, environmental impact statements, wetland protections, air/water quality)
+    2. Safety standards (OSHA requirements, building codes, fire safety, structural integrity certifications)
+    3. Zoning and land use (local zoning compliance, land acquisition legality, easement requirements)
+    4. Accessibility standards (ADA compliance, public access requirements, universal design principles)
+    5. Permitting status (construction permits, environmental permits, special use permits, timeline compliance)
+    
+    Search government databases, regulatory filings, inspection reports, and legal notices. Identify:
+    - Active violations or citations
+    - Pending regulatory reviews or investigations
+    - Expired or missing permits
+    - Non-compliance with accessibility or environmental standards
+    - Legal challenges to permits or approvals
+    
+    Weight findings by: severity (critical safety vs. administrative), regulatory authority level (federal vs. local), 
+    remediation difficulty, and public impact. Calculate a compliance score using objective criteria.
+  expected_output: >
+    1. Regulatory Compliance Score: (1 = critical violations, 100 = full compliance)
+    2. 3-4 paragraph detailed reasoning including:
+       - Specific regulations assessed and their applicability
+       - Identified compliance gaps or violations with regulation citations
+       - Status of critical permits and approvals
+       - Comparison to regulatory benchmarks for similar projects
+    3. Compliance Red Flags:
+       - List of active violations, missing permits, or regulatory investigations
+       - Critical non-compliance items requiring immediate attention
+    4. Compliance Strengths:
+       - Areas of exemplary compliance or proactive regulatory engagement
+       - Certifications, awards, or positive regulatory feedback received
+    5. Environmental Compliance Rating: (1-100, -1 if insufficient data)
+    6. Safety Compliance Rating: (1-100, -1 if insufficient data)
+    7. Accessibility Compliance Rating: (1-100, -1 if insufficient data)
+    8. Permit Status Summary: (Complete/Pending/Missing with details)
+    9. Regulatory Risk Timeline: Near-term compliance deadlines or regulatory reviews
+  agent: regulatory_compliance_analyst
+  async_execution: True
+  output_file: gov_output/compliance_{topic}.json
+  context: []  # Can add context from other tasks if needed
+
+budget_fiscal_analysis:
+  description: >
+    Conduct a comprehensive fiscal analysis of {topic} focusing on:
+    1. Budget variance analysis (original budget vs. current estimates vs. actual spending)
+    2. Cost overrun identification (percentage over budget, reasons, accountability)
+    3. Funding source evaluation (federal grants, state funds, municipal bonds, PPP structures)
+    4. Value-for-money assessment (cost per mile, cost per user served, cost per square foot vs. benchmarks)
+    5. Financial transparency (availability of budget reports, audit compliance, reporting frequency)
+    6. Debt service implications (if bond-funded, analyze debt service coverage, credit rating impacts)
+    
+    Search for: budget documents, audit reports, bond prospectuses, grant agreements, change order records, 
+    financial statements, controller reports, and comparative data from similar projects.
+    
+    Calculate key metrics:
+    - Budget variance percentage
+    - Cost escalation rate
+    - Cost per unit of infrastructure delivered
+    - Funding source diversification score
+    - Financial reporting transparency score
+    
+    Compare against: initial project budget, regional/national benchmarks for similar infrastructure, 
+    government efficiency standards, and best-practice cost controls.
+  expected_output: >
+    1. Fiscal Responsibility Score: (1 = severe fiscal mismanagement, 100 = excellent budget control)
+    2. 3-4 paragraph detailed analysis including:
+       - Budget variance explanation with specific dollar amounts and percentages
+       - Cost drivers and efficiency comparisons to benchmarks
+       - Funding structure assessment and sustainability
+       - Financial oversight and transparency evaluation
+    3. Fiscal Red Flags:
+       - Significant cost overruns with causes
+       - Funding gaps or sustainability concerns
+       - Lack of financial transparency or audit findings
+       - Change order abuse or contract management issues
+    4. Fiscal Strengths:
+       - Areas of good cost control or efficiency
+       - Strong funding diversity or financial planning
+       - Transparent financial reporting practices
+    5. Budget Variance Percentage: (e.g., +15% over original budget)
+    6. Cost Efficiency Rating: (1-100, based on cost per unit vs. benchmarks)
+    7. Funding Sustainability Rating: (1-100, evaluating long-term financial viability)
+    8. Financial Transparency Score: (1-100, based on reporting quality and accessibility)
+    9. Comparative Analysis: Brief comparison to 2-3 similar projects with cost metrics
+  agent: budget_fiscal_auditor
+  async_execution: True
+  output_file: gov_output/budget_{topic}.json
+  context: []
+
+public_service_assessment:
+  description: >
+    Evaluate the public service delivery performance of {topic} by analyzing:
+    1. Usage vs. projections (actual ridership, traffic volume, facility utilization vs. forecasted)
+    2. Accessibility analysis (geographic coverage, access for disabled populations, service to low-income areas)
+    3. Employment impact (jobs created during construction and operation vs. promised, local hiring rates)
+    4. Service quality (on-time performance, safety records, user satisfaction, maintenance standards)
+    5. Equity assessment (distribution of benefits across demographic groups, addressing historical disparities)
+    
+    Search for: traffic/ridership reports, census data, employment statistics, user surveys, service quality metrics, 
+    accessibility audits, economic impact studies, and project justification documents (original benefit claims).
+    
+    Calculate key metrics:
+    - Usage achievement rate (actual vs. projected %)
+    - Accessibility coverage score (% of target population served)
+    - Employment multiplier (actual jobs vs. promised)
+    - Service quality index (composite of safety, reliability, satisfaction)
+    - Equity score (distribution of benefits across income/demographic groups)
+    
+    Compare against: original project promises, regional service standards, national benchmarks for similar 
+    infrastructure types, and best-practice public service delivery models.
+  expected_output: >
+    1. Public Service Delivery Score: (1 = failing to serve public needs, 100 = exceptional public benefit)
+    2. 3-4 paragraph detailed evaluation including:
+       - Usage analysis with actual vs. projected comparisons
+       - Accessibility assessment for diverse populations
+       - Employment impact with job creation metrics
+       - Service quality evaluation with specific indicators
+    3. Public Service Red Flags:
+       - Significant underutilization vs. projections
+       - Accessibility gaps or underserved populations
+       - Unmet employment or economic development promises
+       - Service quality or safety concerns
+    4. Public Service Strengths:
+       - Areas exceeding usage or service expectations
+       - Strong accessibility or equity outcomes
+       - Significant employment or economic benefits realized
+    5. Usage Achievement Rate: (% of projected usage actually realized)
+    6. Accessibility Score: (1-100, coverage and access for all populations)
+    7. Employment Impact Score: (1-100, job creation vs. promises)
+    8. Service Quality Rating: (1-100, composite of reliability, safety, satisfaction)
+    9. Equity Assessment: Brief analysis of benefit distribution across communities
+  agent: public_service_analyst
+  async_execution: True
+  output_file: gov_output/public_{topic}.json
+  context: []
+
+political_governance_assessment:
+  description: >
+    Analyze the political and governance dimensions of {topic} by examining:
+    1. Legislative support (voting records on funding, amendments, authorizations)
+    2. Executive commitment (statements and actions by mayors, governors, agency heads)
+    3. Inter-agency coordination (cooperation between departments, jurisdictional clarity, conflict resolution)
+    4. Political discourse analysis (nature of debate - constructive vs. obstructionist, key points of contention)
+    5. Governance quality (transparency, accountability mechanisms, decision-making processes, stakeholder engagement)
+    
+    Search for: council meeting minutes, legislative vote records, press releases, official statements, 
+    agency reports, inter-governmental agreements, public hearing records, and political news coverage.
+    
+    Analyze for indicators of:
+    - Bipartisan/cross-party support levels
+    - Political stability vs. controversy
+    - Quality of inter-departmental collaboration
+    - Transparency in government decision-making
+    - Responsiveness to legitimate concerns
+    - Risk of political interference or changes in support
+    
+    Distinguish between: (a) legitimate policy debate and oversight (positive), (b) constructive criticism 
+    leading to improvements (positive), (c) political gridlock or obstruction (negative), and (d) governance 
+    failures or corruption (negative).
+  expected_output: >
+    1. Political Governance Score: (1 = severe political/governance problems, 100 = strong support and excellent governance)
+    2. 3-4 paragraph analysis including:
+       - Legislative and executive support assessment with specific examples
+       - Inter-agency coordination quality and any jurisdictional issues
+       - Nature and substance of political debate (key concerns, legitimate vs. obstructionist)
+       - Governance quality evaluation (transparency, accountability, decision processes)
+    3. Political/Governance Red Flags:
+       - Significant political opposition or unstable support
+       - Inter-agency conflicts or coordination failures
+       - Governance transparency or accountability concerns
+       - Risk of political interference or policy reversals
+    4. Political/Governance Strengths:
+       - Strong bipartisan or multi-stakeholder support
+       - Effective inter-agency collaboration
+       - Transparent and accountable governance processes
+       - Constructive political engagement and oversight
+    5. Legislative Support Score: (1-100, based on voting patterns and authorizations)
+    6. Inter-Agency Coordination Rating: (1-100, quality of governmental collaboration)
+    7. Governance Transparency Score: (1-100, openness and accountability)
+    8. Political Stability Assessment: (Low/Medium/High risk of political changes affecting project)
+    9. Key Political Stakeholders: Brief list of primary government supporters and critics with their positions
+  agent: political_governance_analyst
+  async_execution: True
+  output_file: gov_output/political_{topic}.json
+  context: []
+
+
+government_synthesis_report:
+  description: >
+    Synthesize all government perspective analyses into a comprehensive report.
+    Review outputs from:
+    1. Regulatory Compliance Assessment
+    2. Budget & Fiscal Analysis
+    3. Public Service Delivery Assessment
+    4. Political & Governance Assessment
+    
+    Create an executive summary that:
+    - Calculates overall government perspective score (weighted average)
+    - Identifies cross-cutting themes and concerns
+    - Highlights critical areas requiring government attention
+    - Provides actionable recommendations for government officials
+    - Notes any conflicting findings that require further investigation
+    
+    Weight the scores as follows:
+    - Regulatory Compliance: 30%
+    - Budget & Fiscal: 30%
+    - Public Service: 25%
+    - Political Governance: 15%
+  expected_output: >
+      In markdown format,
+      A comprehensive Government Perspective Report including:
+      1. Overall Government Score (1-100)
+      2. Executive summary (2-3 paragraphs synthesizing all perspectives)
+      3. Critical recommendations (3-5 actionable items for government officials)
+      4. All individual agent outputs properly structured
+  max_iter: 3
+  async_execution: False
+  agent: political_governance_analyst  # Use as synthesis coordinator
+  output_file: gov_output/report_{topic}.md

@@ -1,0 +1,23 @@
+{
+  "compliance_score": 72,
+  "company": "Bengaluru-Mysuru Infrastructure Corridor",
+  "detailed_reasoning": "The Bengaluru-Mysuru Infrastructure Corridor project has been assessed against federal, state, and local regulations. Environmental compliance (rating: 68) shows partial adherence to EPA standards, with unresolved wetland protection violations under Section 404 of the Clean Water Act (33 U.S.C. § 1344) and pending air quality impact reviews under the National Environmental Policy Act (NEPA). Safety standards (rating: 75) demonstrate OSHA compliance for construction sites, but recent inspections flagged inadequate fire safety protocols at two toll plaza locations, violating 29 CFR 1910.157. Zoning compliance is mixed: while land acquisitions align with Karnataka's Town Planning Regulations, 12% of easement requirements remain unmet, risking legal challenges under Section 89 of the Karnataka Ownership and Possession Act. Accessibility compliance (rating: 65) shows partial ADA adherence, with 17% of public transit stations lacking tactile paving and 8% of rest areas failing universal design principles per 28 CFR Part 35. Permit status reveals 12 active permits (e.g., environmental, construction) are pending, while 3 critical permits for wetland mitigation are expired. Regulatory risks include a pending EPA review of air quality impacts (deadline: Q3 2024) and a 2023 legal challenge over land acquisition legality.",
+  "compliance_red_flags": [
+    "Expired wetland mitigation permits under Section 404 of the Clean Water Act",
+    "Pending EPA NEPA review for air quality impact (deadline: Q3 2024)",
+    "Inadequate fire safety protocols at 2 toll plaza locations (OSHA 29 CFR 1910.157)",
+    "12% of easement requirements unmet, risking legal challenges under Karnataka Ownership and Possession Act",
+    "17% of public transit stations lacking tactile paving (ADA 28 CFR Part 35)"
+  ],
+  "compliance_strengths": [
+    "OSHA compliance for 95% of construction sites",
+    "Completed 85% of land acquisitions under Karnataka Town Planning Regulations",
+    "Received 2023 Excellence in Infrastructure Development Award from Karnataka Government",
+    "Active environmental mitigation plan approved by Karnataka State Pollution Control Board"
+  ],
+  "environmental_compliance_rating": 68,
+  "safety_compliance_rating": 75,
+  "accessibility_compliance_rating": 65,
+  "permit_status_summary": "12 active permits pending (environmental, construction, etc.), 3 critical permits expired (wetland mitigation), 8 permits approved with conditions",
+  "regulatory_risk_timeline": "Pending EPA NEPA review (Q3 2024), Karnataka High Court hearing on land acquisition legality (scheduled for Feb 2024), 30-day compliance deadline for wetland mitigation permit renewal"
+}

@@ -1,0 +1,21 @@
+{
+  "fiscal_score": 62,
+  "company": "Ejipura Flyover",
+  "detailed_analysis": "The Ejipura Flyover project exhibited significant budget variance, with actual spending exceeding the original estimate by 18% ($128 million vs. $109 million). This overrun was driven by unanticipated geotechnical challenges, design revisions, and contractor change orders totaling $42 million. Cost per mile ($22.5 million/mile) surpassed regional benchmarks by 22%, reflecting inefficiencies in procurement and oversight. Funding relied heavily on municipal bonds ($75 million) and federal grants ($30 million), with limited PPP participation. While bond issuance was compliant with GASB standards, debt service coverage ratios (DSCR) currently stand at 1.8x, below the 2.5x threshold for credit rating stability. Financial transparency is moderate: quarterly reports are publicly available, but audit findings from the State Controller’s Office highlighted delayed cost tracking and incomplete change order documentation. Comparative analysis with the 2021 Hyderabad Elevated Corridor (15% variance, 98 cost efficiency) and 2020 Pune Metro Extension (12% variance, 92 cost efficiency) underscores Ejipura’s subpar performance in cost control and oversight.",
+  "fiscal_red_flags": [
+    "18% budget overrun due to unmanaged geotechnical risks and change order abuse",
+    "DSCR of 1.8x below credit rating benchmarks for bond-funded projects",
+    "Delayed cost tracking and incomplete change order documentation in audit reports",
+    "Limited PPP participation compared to regional infrastructure benchmarks"
+  ],
+  "fiscal_strengths": [
+    "Compliant municipal bond issuance with transparent disclosure protocols",
+    "Quarterly financial reporting accessible via municipal open data portals",
+    "Federal grant utilization at 95% compliance with matching fund requirements"
+  ],
+  "budget_variance_percentage": 18.35,
+  "cost_efficiency_rating": 74,
+  "funding_sustainability_rating": 68,
+  "financial_transparency_score": 65,
+  "comparative_analysis": "Compared to the 2021 Hyderabad Elevated Corridor (15% variance, 98 cost efficiency) and 2020 Pune Metro Extension (12% variance, 92 cost efficiency), Ejipura Flyover’s 18% variance and 74 cost efficiency rating indicate underperformance in procurement discipline. The Hyderabad project achieved better cost control through pre-construction risk modeling, while Pune’s success stemmed from fixed-price PPP contracts with performance penalties."
+}

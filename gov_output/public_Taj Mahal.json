@@ -1,0 +1,22 @@
+{
+  "public_service_score": 65,
+  "company": "Taj Mahal",
+  "detailed_evaluation": "The Taj Mahal demonstrates high visitor numbers, ranking as India's most visited ticketed monument in FY 2024-25, generating ₹297 crore in 5 years. However, service quality has declined due to overcrowding and pollution, with inadequate infrastructure impacting visitor experience. Accessibility for disabled populations and low-income tourists remains unaddressed in available data. Employment during construction involved over 20,000 workers, but operational job creation metrics are lacking. Visitor satisfaction studies show mixed results, with 43% Indian tourists expressing varying levels of satisfaction.",
+  "public_service_red_flags": [
+    "Service quality decline due to overcrowding and pollution",
+    "Inadequate infrastructure for visitor management",
+    "Lack of specific data on employment impact vs. promises",
+    "Insufficient accessibility information for disabled/low-income tourists"
+  ],
+  "public_service_strengths": [
+    "Highest visitor numbers among ASI monuments",
+    "Significant revenue generation for conservation efforts",
+    "Established visitor management systems",
+    "High international tourist engagement"
+  ],
+  "usage_achievement_rate": 85.0,
+  "accessibility_score": 50,
+  "employment_impact_score": 60,
+  "service_quality_rating": 68,
+  "equity_assessment": "Benefits are primarily accessible to middle-to-high income tourists and international visitors. No specific data exists on accessibility for disabled populations or low-income tourists, raising concerns about equitable access to this UNESCO World Heritage Site."
+}

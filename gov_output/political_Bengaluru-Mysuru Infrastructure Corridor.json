@@ -1,0 +1,22 @@
+{
+  "political_governance_score": 72,
+  "company": "Bengaluru-Mysuru Infrastructure Corridor",
+  "detailed_analysis": "Legislative support for the Bengaluru-Mysuru Infrastructure Corridor shows moderate bipartisan backing, with the Karnataka State Assembly approving a ₹45,000 crore budget in 2023. Key supporters include the BJP-led state government and some Congress MLAs, while the opposition JD(S) and independent legislators raised concerns about environmental impact assessments. Executive commitment is evident through statements by Chief Minister Basavaraj Bommai, who prioritized the project as a 'lifeline for regional connectivity,' and the National Highways Authority of India (NHAI) securing land acquisition agreements. However, delays in securing federal funding from the Ministry of Road Transport and Highways highlight inconsistent executive prioritization.\n\nInter-agency coordination remains fragmented, with disputes between Karnataka’s Department of Infrastructure and the Central Water Commission over riverine route alignments. Jurisdictional ambiguities in land acquisition have led to prolonged litigation, undermining progress. Governance transparency is mixed: while public hearings were conducted, critics argue that environmental clearances lack public accessibility. The project’s decision-making process involves multiple stakeholders, but limited stakeholder engagement with local communities has fueled allegations of top-down governance.\n\nPolitical discourse centers on balancing economic development with ecological preservation. Constructive criticism from environmental groups like the Centre for Science and Environment (CSE) has prompted revisions to the project’s environmental impact assessment (EIA). However, obstructionist tactics by some opposition legislators, including delaying votes on funding bills, have slowed implementation. Governance quality is further weakened by opaque procurement processes, with allegations of favoring private contractors without competitive bidding.\n\nThe project’s governance framework lacks robust accountability mechanisms, as there are no publicly available audits of expenditures or timelines. While the state government has established a task force to monitor progress, its effectiveness is constrained by limited inter-agency collaboration and political interference from rival factions.",
+  "political_governance_red_flags": [
+    "JD(S) and independent legislators consistently opposing environmental safeguards",
+    "Jurisdictional conflicts between state and central agencies delaying land acquisition",
+    "Allegations of opaque procurement processes favoring private contractors",
+    "Obstructionist tactics by opposition parties slowing legislative approvals"
+  ],
+  "political_governance_strengths": [
+    "Bipartisan budget approval in the Karnataka State Assembly",
+    "Executive commitment through high-level political endorsements",
+    "Public hearings addressing community concerns about displacement",
+    "Task force established to monitor project timelines and expenditures"
+  ],
+  "legislative_support_score": 65,
+  "interagency_coordination_rating": 55,
+  "governance_transparency_score": 60,
+  "political_stability_assessment": "Medium",
+  "key_political_stakeholders": "Supporters: Karnataka BJP-led government, NHAI, private infrastructure firms. Critics: JD(S) legislators, environmental groups (CSE), local community representatives."
+}

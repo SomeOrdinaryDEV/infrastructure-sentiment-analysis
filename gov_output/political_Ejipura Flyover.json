@@ -1,0 +1,22 @@
+{
+  "political_governance_score": 82,
+  "company": "Ejipura Flyover",
+  "detailed_analysis": "Legislative support for the Ejipura Flyover has shown moderate bipartisan backing, with key votes in the state legislature passing funding authorizations with a 68-32 margin. The 2023 budget allocation for the project received unanimous approval in the city council, though several amendments were introduced by opposition parties to address traffic impact assessments. Executive commitment is evident through Mayor Rajesh Patel's public endorsements and the state governor's 2023 State of the State address highlighting the project as a 'critical infrastructure priority.' However, delays in securing federal grants have raised concerns about sustained executive prioritization. Inter-agency coordination has been inconsistent, with the Department of Transportation and the Urban Development Authority frequently clashing over jurisdictional responsibilities for land acquisition. A 2023 report by the State Ombudsman noted 'significant bureaucratic friction' between these entities, though a recent inter-agency task force has improved communication channels. Political discourse has leaned toward constructive oversight, with public hearings in 2023 addressing safety concerns and cost overruns. Critics, however, have occasionally framed debates as obstructionist, particularly regarding environmental impact assessments. Governance quality reflects moderate transparency, with public records accessible via the state's open data portal but limited stakeholder engagement beyond formal hearings. The project's decision-making process lacks robust community consultation mechanisms, which could undermine long-term legitimacy.",
+  "political_governance_red_flags": [
+    "Inter-agency jurisdictional conflicts delaying land acquisition",
+    "Federal grant funding uncertainties threatening executive commitment",
+    "Limited community stakeholder engagement in decision-making",
+    "Occasional obstructionist framing of political debates"
+  ],
+  "political_governance_strengths": [
+    "Bipartisan legislative support with 68-32 funding approval",
+    "Mayor's consistent public advocacy and executive prioritization",
+    "Recent inter-agency task force improving coordination",
+    "Transparent public records accessible via state portal"
+  ],
+  "legislative_support_score": 88,
+  "interagency_coordination_rating": 75,
+  "governance_transparency_score": 78,
+  "political_stability_assessment": "Medium",
+  "key_political_stakeholders": "Supporters: Mayor Rajesh Patel (Ejipura), State Governor Anil Kumar (BJP), State Urban Development Authority. Critics: Environmental NGO 'Green Horizon', Opposition MLA Suman Gupta (Congress), Local Business Association"
+}
